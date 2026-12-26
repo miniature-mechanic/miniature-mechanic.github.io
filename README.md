@@ -1,1 +1,1 @@
-# miniature-mechanic.github.io
+Coursework Website for Generative AI. 
